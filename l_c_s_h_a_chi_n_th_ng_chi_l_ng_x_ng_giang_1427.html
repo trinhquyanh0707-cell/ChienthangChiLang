@@ -1,0 +1,1478 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lược đồ số hóa tương tác: Chiến thắng Chi Lăng - Xương Giang (8/10 – 3/11/1427)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Noto+Serif:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+      --font-serif: 'Noto Serif', Georgia, serif;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: #FAF7F0;
+      color: #1E293B;
+      overflow-x: hidden;
+    }
+
+    .font-serif-vn {
+      font-family: var(--font-serif);
+    }
+
+    /* Map Background Themes */
+    .map-theme-sgk {
+      background-color: #FBE056;
+    }
+
+    .map-theme-tactical {
+      background-color: #F3E5AB;
+      background-image:
+        radial-gradient(circle at 25% 35%, rgba(180, 83, 9, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 75% 65%, rgba(146, 64, 14, 0.09) 0%, transparent 55%),
+        repeating-radial-gradient(circle at 55% 45%, transparent 0, transparent 26px, rgba(120, 53, 15, 0.06) 27px, transparent 28px);
+    }
+
+    /* River Flow Animation */
+    @keyframes riverFlow {
+      to {
+        stroke-dashoffset: -40;
+      }
+    }
+    .anim-enabled .river-flow {
+      stroke-dasharray: 10 15;
+      animation: riverFlow 2.8s linear infinite;
+    }
+
+    /* Lure & Attack Subtle Pulse / Dash */
+    @keyframes pulseRing {
+      0% {
+        transform: scale(0.75);
+        opacity: 0.95;
+      }
+      75% {
+        transform: scale(1.85);
+        opacity: 0;
+      }
+      100% {
+        transform: scale(1.85);
+        opacity: 0;
+      }
+    }
+    .anim-enabled .active-pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseRing 1.7s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+    }
+
+    @keyframes highlightGlow {
+      0%, 100% {
+        filter: drop-shadow(0 0 4px rgba(185, 28, 28, 0.75));
+      }
+      50% {
+        filter: drop-shadow(0 0 11px rgba(234, 88, 12, 0.95));
+      }
+    }
+
+    .map-node {
+      cursor: pointer;
+      transition: transform 0.2s ease, filter 0.2s ease, opacity 0.3s ease;
+    }
+    .map-node:hover {
+      filter: drop-shadow(0 0 8px rgba(153, 27, 27, 0.85));
+    }
+
+    .dimmed-el {
+      opacity: 0.14 !important;
+      transition: opacity 0.3s ease;
+    }
+    .highlighted-el {
+      opacity: 1 !important;
+      animation: highlightGlow 1.3s ease-in-out infinite;
+      transition: opacity 0.25s ease;
+    }
+
+    /* Arrow reveal animation when switching phase */
+    @keyframes fadeSlideIn {
+      from {
+        opacity: 0;
+        transform: scale(0.96);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+    .anim-enabled .phase-reveal {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: fadeSlideIn 0.45s ease-out forwards;
+    }
+
+    /* Custom Scrollbar */
+    .custom-scroll::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: #F1ECE1;
+      border-radius: 4px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 4px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb:hover {
+      background: #94A3B8;
+    }
+
+    .no-select {
+      user-select: none;
+      -webkit-user-select: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-[#FAF7F0] text-slate-800">
+
+  <!-- HEADER -->
+  <header class="bg-gradient-to-r from-[#7F1D1D] via-[#991B1B] to-[#92400E] text-amber-50 shadow-lg border-b-2 border-amber-500/50 z-30">
+    <div class="max-w-[1600px] mx-auto px-3 sm:px-6 py-2.5 sm:py-3 flex flex-col xl:flex-row xl:items-center xl:justify-between gap-2.5">
+      <!-- Brand & Title -->
+      <div class="flex items-start sm:items-center gap-3">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-amber-400/20 border border-amber-300/60 flex items-center justify-center shrink-0 shadow-inner">
+          <svg class="w-6 h-6 text-amber-300" viewBox="0 0 24 24" fill="currentColor">
+            <polygon points="12,1.5 14.7,8.2 21.8,7.8 16.4,12.8 19.2,19.8 12,16.1 4.8,19.8 7.6,12.8 2.2,7.8 9.3,8.2" />
+          </svg>
+        </div>
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-2 py-0.5 text-[10px] sm:text-[11px] font-bold uppercase tracking-wider bg-amber-500/25 text-amber-200 border border-amber-400/40 rounded-md">
+              Bảo tàng Lịch sử Quốc gia Việt Nam • Tư liệu số hóa
+            </span>
+            <span class="text-xs text-amber-200/85 hidden sm:inline">Khởi nghĩa Lam Sơn (1418 – 1427)</span>
+          </div>
+          <h1 class="font-serif-vn text-base sm:text-xl md:text-2xl font-extrabold tracking-tight text-white leading-tight mt-0.5">
+            CHIẾN THẮNG CHI LĂNG – XƯƠNG GIANG (8/10 – 3/11/1427)
+          </h1>
+          <p class="text-xs sm:text-sm text-amber-100/90">
+            Nghệ thuật quân sự đỉnh cao: <span class="text-amber-300 font-semibold">“Vây thành diệt viện”</span> — Đập tan 15 vạn viện binh nhà Minh
+          </p>
+        </div>
+      </div>
+
+      <!-- Toolbar Controls -->
+      <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+        <!-- Map Theme Toggle -->
+        <div class="inline-flex rounded-lg bg-[#5C1111]/80 p-0.5 border border-amber-400/35" role="group">
+          <button id="btn-theme-sgk" onclick="setMapTheme('sgk')" class="px-2.5 py-1.5 text-xs font-bold rounded-md bg-amber-400 text-red-950 shadow-sm transition">
+            Chuẩn SGK sắc nét
+          </button>
+          <button id="btn-theme-tactical" onclick="setMapTheme('tactical')" class="px-2.5 py-1.5 text-xs font-semibold rounded-md text-amber-100 hover:text-white transition">
+            Địa hình chiến thuật
+          </button>
+        </div>
+
+        <!-- Toggle Legend -->
+        <button id="btn-toggle-legend" onclick="toggleLegendVisibility()" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-[#5C1111]/80 hover:bg-[#7F1D1D] text-amber-100 border border-amber-400/35 transition">
+          <svg class="w-4 h-4 text-amber-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h10" />
+          </svg>
+          <span id="legend-btn-text">Ẩn Chú giải</span>
+        </button>
+
+        <!-- Toggle Animation -->
+        <button id="btn-toggle-anim" onclick="toggleAnimations()" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-[#5C1111]/80 hover:bg-[#7F1D1D] text-amber-100 border border-amber-400/35 transition">
+          <svg class="w-4 h-4 text-amber-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+          </svg>
+          <span id="anim-btn-text">Hiệu ứng: Bật</span>
+        </button>
+
+        <!-- Reset View -->
+        <button onclick="resetView()" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-bold bg-amber-500/25 hover:bg-amber-500/40 text-amber-200 border border-amber-400/50 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+          </svg>
+          <span>Khôi phục</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT (2-Column Desktop, Stacked Mobile) -->
+  <main class="flex-1 max-w-[1600px] w-full mx-auto p-2.5 sm:p-4 flex flex-col lg:flex-row gap-3 sm:gap-4">
+
+    <!-- LEFT COLUMN: INTERACTIVE SVG MAP + TIMELINE (64% on Desktop) -->
+    <section class="w-full lg:w-[64%] flex flex-col gap-3">
+      
+      <!-- MAP CONTAINER -->
+      <div id="map-container" class="relative w-full h-[560px] sm:h-[660px] lg:h-[710px] rounded-2xl overflow-hidden shadow-md border-2 border-amber-900/25 map-theme-sgk anim-enabled transition-colors duration-300 no-select">
+        
+        <!-- HOVER TOOLTIP -->
+        <div id="map-tooltip" class="hidden pointer-events-none fixed z-50 px-3 py-1.5 rounded-lg bg-slate-900/95 text-white text-xs shadow-xl border border-amber-400/50 max-w-[240px]">
+          <div id="tooltip-title" class="font-bold text-amber-300"></div>
+          <div id="tooltip-sub" class="text-[11px] text-slate-200 mt-0.5"></div>
+        </div>
+
+        <!-- TOP-LEFT LEGEND BOX (Exact match to textbook layout) -->
+        <div id="legend-panel" class="absolute top-2.5 left-2.5 z-20 bg-white/95 backdrop-blur-sm border-2 border-slate-900 rounded-xl shadow-lg p-2.5 sm:p-3 w-[235px] sm:w-[275px] transition-all">
+          <div class="flex items-center justify-between border-b border-slate-300 pb-1.5 mb-1.5">
+            <h2 class="font-serif-vn text-xs sm:text-sm font-extrabold uppercase tracking-wide text-slate-900">
+              CHÚ GIẢI
+            </h2>
+            <div class="flex items-center gap-1">
+              <button id="btn-clear-filter" onclick="clearLegendFilter()" class="hidden text-[10px] font-bold px-1.5 py-0.5 rounded bg-red-100 text-red-800 hover:bg-red-200">
+                Bỏ lọc
+              </button>
+              <button onclick="toggleLegendCollapse()" class="p-0.5 rounded hover:bg-slate-100 text-slate-700" title="Thu gọn / Mở rộng">
+                <svg id="legend-chevron" class="w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div id="legend-list" class="space-y-1 text-[11px] sm:text-xs text-slate-900">
+            <!-- 1. Hướng tiến quân của viện binh quân Minh -->
+            <div data-legend="ming-attack" onclick="toggleLegendFilter('ming-attack')" onmouseenter="hoverLegend('ming-attack')" onmouseleave="hoverLegend(null)" class="legend-item flex items-center gap-2 px-1.5 py-0.5 rounded-md cursor-pointer hover:bg-blue-50 transition">
+              <svg class="w-9 h-4 shrink-0" viewBox="0 0 44 18">
+                <path d="M2,11 Q18,5 33,8 L31,3.5 L42,9.5 L30,14.5 L32,10.5 Q18,8.5 2,13.5 Z" fill="#1D4ED8" stroke="#0F172A" stroke-width="1.1" stroke-linejoin="round" />
+              </svg>
+              <span class="font-medium leading-tight">Hướng tiến quân của viện binh quân Minh</span>
+            </div>
+
+            <!-- 2. Hướng nhử địch vào trận địa -->
+            <div data-legend="lam-son-lure" onclick="toggleLegendFilter('lam-son-lure')" onmouseenter="hoverLegend('lam-son-lure')" onmouseleave="hoverLegend(null)" class="legend-item flex items-center gap-2 px-1.5 py-0.5 rounded-md cursor-pointer hover:bg-amber-50 transition">
+              <svg class="w-9 h-4 shrink-0" viewBox="0 0 44 18">
+                <defs>
+                  <linearGradient id="lg-lure-mini" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#FDE047" />
+                    <stop offset="100%" stop-color="#EA580C" />
+                  </linearGradient>
+                </defs>
+                <polygon points="4,6 25,6 25,2.5 39,9 25,15.5 25,12 4,12" fill="url(#lg-lure-mini)" stroke="#7C2D12" stroke-width="1.1" stroke-linejoin="round" />
+              </svg>
+              <span class="font-medium leading-tight">Hướng nhử địch vào trận địa</span>
+            </div>
+
+            <!-- 3. Nghĩa quân Lam Sơn chặn đánh viện binh quân Minh -->
+            <div data-legend="lam-son-block" onclick="toggleLegendFilter('lam-son-block')" onmouseenter="hoverLegend('lam-son-block')" onmouseleave="hoverLegend(null)" class="legend-item flex items-center gap-2 px-1.5 py-0.5 rounded-md cursor-pointer hover:bg-red-50 transition">
+              <svg class="w-9 h-4 shrink-0" viewBox="0 0 44 18">
+                <polygon points="3,3.5 11,9 3,14.5 27,11.5 26,15 41,9 26,3 27,6.5" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.1" stroke-linejoin="round" />
+              </svg>
+              <span class="font-medium leading-tight">Nghĩa quân Lam Sơn chặn đánh viện binh quân Minh</span>
+            </div>
+
+            <!-- 4. Nghĩa quân Lam Sơn phục kích -->
+            <div data-legend="lam-son-ambush" onclick="toggleLegendFilter('lam-son-ambush')" onmouseenter="hoverLegend('lam-son-ambush')" onmouseleave="hoverLegend(null)" class="legend-item flex items-center gap-2 px-1.5 py-0.5 rounded-md cursor-pointer hover:bg-red-50 transition">
+              <svg class="w-9 h-4 shrink-0" viewBox="0 0 44 18">
+                <path d="M5,14 Q22,6 39,14 L36,16.5 Q22,10.5 8,16.5 Z" fill="#EF4444" stroke="#7F1D1D" stroke-width="1" />
+                <polygon points="18,10 18,6.5 14,6.5 22,1.5 30,6.5 26,6.5 26,10" fill="#EF4444" stroke="#7F1D1D" stroke-width="1" stroke-linejoin="round" />
+              </svg>
+              <span class="font-medium leading-tight">Nghĩa quân Lam Sơn phục kích</span>
+            </div>
+
+            <!-- 5. Đạo viện binh quân Minh bị tiêu diệt -->
+            <div data-legend="ming-destroyed" onclick="toggleLegendFilter('ming-destroyed')" onmouseenter="hoverLegend('ming-destroyed')" onmouseleave="hoverLegend(null)" class="legend-item flex items-center gap-2 px-1.5 py-0.5 rounded-md cursor-pointer hover:bg-blue-50 transition">
+              <svg class="w-9 h-4 shrink-0" viewBox="0 0 44 18">
+                <path d="M2,11 Q16,5 30,9 L28,4.5 L38,10.5 L27,15 L29,11.5 Q16,8.5 2,13.5 Z" fill="#1D4ED8" stroke="#0F172A" stroke-width="1" />
+                <path d="M31,4 L41,14 M41,4 L31,14" stroke="#1E3A8A" stroke-width="2" stroke-linecap="round" />
+              </svg>
+              <span class="font-medium leading-tight">Đạo viện binh quân Minh bị tiêu diệt</span>
+            </div>
+
+            <!-- 6. Thành địch bị tiêu diệt -->
+            <div data-legend="fort-destroyed" onclick="toggleLegendFilter('fort-destroyed')" onmouseenter="hoverLegend('fort-destroyed')" onmouseleave="hoverLegend(null)" class="legend-item flex items-center gap-2 px-1.5 py-0.5 rounded-md cursor-pointer hover:bg-red-50 transition">
+              <svg class="w-9 h-4 shrink-0" viewBox="0 0 44 18">
+                <path d="M14,3 A7,7 0 0,0 14,15" fill="none" stroke="#DC2626" stroke-width="3" stroke-linecap="round" />
+                <path d="M30,3 A7,7 0 0,1 30,15" fill="none" stroke="#DC2626" stroke-width="3" stroke-linecap="round" />
+                <rect x="17" y="4" width="10" height="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.3" />
+                <path d="M17,4 L27,14 M27,4 L17,14" stroke="#0F172A" stroke-width="1.3" />
+              </svg>
+              <span class="font-medium leading-tight">Thành địch bị tiêu diệt</span>
+            </div>
+
+            <!-- 7. Thành địch bị bao vây -->
+            <div data-legend="fort-besieged" onclick="toggleLegendFilter('fort-besieged')" onmouseenter="hoverLegend('fort-besieged')" onmouseleave="hoverLegend(null)" class="legend-item flex items-center gap-2 px-1.5 py-0.5 rounded-md cursor-pointer hover:bg-red-50 transition">
+              <svg class="w-9 h-4 shrink-0" viewBox="0 0 44 18">
+                <path d="M14,3 A7,7 0 0,0 14,15" fill="none" stroke="#DC2626" stroke-width="3" stroke-linecap="round" />
+                <path d="M30,3 A7,7 0 0,1 30,15" fill="none" stroke="#DC2626" stroke-width="3" stroke-linecap="round" />
+                <rect x="17" y="4" width="10" height="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.3" />
+              </svg>
+              <span class="font-medium leading-tight">Thành địch bị bao vây</span>
+            </div>
+
+            <!-- 8. Nơi nghĩa quân Lam Sơn giành thắng lợi lớn -->
+            <div data-legend="victory-star" onclick="toggleLegendFilter('victory-star')" onmouseenter="hoverLegend('victory-star')" onmouseleave="hoverLegend(null)" class="legend-item flex items-center gap-2 px-1.5 py-0.5 rounded-md cursor-pointer hover:bg-amber-50 transition">
+              <svg class="w-9 h-4 shrink-0" viewBox="0 0 44 18">
+                <defs>
+                  <radialGradient id="lg-star-mini" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#FEF08A" />
+                    <stop offset="65%" stop-color="#F59E0B" />
+                    <stop offset="100%" stop-color="#DC2626" />
+                  </radialGradient>
+                </defs>
+                <polygon points="22,1 24.5,6 30,5 26,9.5 29.5,14.5 23.5,12.5 21,17.5 19.5,12 14,13 18,9 15,4 20,6" fill="url(#lg-star-mini)" stroke="#7F1D1D" stroke-width="0.9" />
+              </svg>
+              <span class="font-medium leading-tight">Nơi nghĩa quân Lam Sơn giành thắng lợi lớn</span>
+            </div>
+
+            <!-- 9. Biên giới quốc gia ngày nay -->
+            <div data-legend="national-border" onclick="toggleLegendFilter('national-border')" onmouseenter="hoverLegend('national-border')" onmouseleave="hoverLegend(null)" class="legend-item flex items-center gap-2 px-1.5 py-0.5 rounded-md cursor-pointer hover:bg-slate-100 transition">
+              <svg class="w-9 h-4 shrink-0" viewBox="0 0 44 18">
+                <path d="M2,11 Q12,6 22,10 T42,8" fill="none" stroke="#0F172A" stroke-width="2.2" stroke-dasharray="8 3 1.5 3" stroke-linecap="round" />
+              </svg>
+              <span class="font-medium leading-tight">Biên giới quốc gia ngày nay</span>
+            </div>
+          </div>
+
+          <p class="text-[10px] text-slate-500 mt-1.5 pt-1 border-t border-slate-200 italic">
+            * Di chuột hoặc nhấn vào ký hiệu để lọc trên bản đồ
+          </p>
+        </div>
+
+        <!-- TOP-RIGHT ZOOM CONTROLS -->
+        <div class="absolute top-2.5 right-2.5 z-20 flex flex-col items-end gap-1.5">
+          <div class="bg-white/95 backdrop-blur-sm border border-slate-300 rounded-xl shadow-md p-1 flex flex-col gap-1">
+            <button onclick="zoomMap(0.22)" class="w-8 h-8 rounded-lg hover:bg-slate-100 flex items-center justify-center text-slate-800 font-bold text-lg" title="Phóng to (+)">+</button>
+            <div class="h-px bg-slate-200 mx-1"></div>
+            <button onclick="zoomMap(-0.22)" class="w-8 h-8 rounded-lg hover:bg-slate-100 flex items-center justify-center text-slate-800 font-bold text-lg" title="Thu nhỏ (-)">−</button>
+            <div class="h-px bg-slate-200 mx-1"></div>
+            <button onclick="resetView()" class="w-8 h-8 rounded-lg hover:bg-slate-100 flex items-center justify-center text-slate-700" title="Khôi phục góc nhìn">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4" />
+              </svg>
+            </button>
+          </div>
+          <div id="zoom-badge" class="px-2 py-0.5 rounded-md bg-slate-900/80 text-white text-[10px] font-bold">
+            100%
+          </div>
+        </div>
+
+        <!-- BOTTOM-RIGHT COMPASS & HINT -->
+        <div class="absolute bottom-2.5 right-2.5 z-10 pointer-events-none flex items-center gap-2 bg-white/85 backdrop-blur-sm px-2.5 py-1 rounded-lg border border-slate-300/80 shadow-sm">
+          <svg class="w-5 h-5 text-slate-800" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 2" />
+            <polygon points="12,3 14.5,12 12,10.5 9.5,12" fill="#991B1B" />
+            <polygon points="12,21 14.5,12 12,13.5 9.5,12" fill="#475569" />
+            <text x="12" y="2.3" text-anchor="middle" font-size="4.5" font-weight="bold" fill="#991B1B">B</text>
+          </svg>
+          <div class="text-[10px] text-slate-700 leading-tight">
+            <div class="font-bold">Kéo thả để di chuyển</div>
+            <div class="text-slate-500">Cuộn chuột để thu phóng</div>
+          </div>
+        </div>
+
+        <!-- MAIN SVG VECTOR MAP (viewBox="0 0 750 1000") -->
+        <svg id="battle-svg" class="w-full h-full cursor-grab active:cursor-grabbing" viewBox="0 0 750 1000" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <!-- Gradients matching reference image -->
+            <linearGradient id="grad-lure" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#FDE047" />
+              <stop offset="55%" stop-color="#FB923C" />
+              <stop offset="100%" stop-color="#EA580C" />
+            </linearGradient>
+
+            <radialGradient id="grad-victory-star" cx="50%" cy="50%" r="55%">
+              <stop offset="0%" stop-color="#FEF9C3" />
+              <stop offset="45%" stop-color="#FACC15" />
+              <stop offset="80%" stop-color="#F97316" />
+              <stop offset="100%" stop-color="#DC2626" />
+            </radialGradient>
+
+            <linearGradient id="grad-ming-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#2563EB" />
+              <stop offset="100%" stop-color="#1D4ED8" />
+            </linearGradient>
+
+            <filter id="drop-shadow-sm" x="-15%" y="-15%" width="130%" height="130%">
+              <feDropShadow dx="1" dy="2" stdDeviation="1.8" flood-color="#0F172A" flood-opacity="0.28" />
+            </filter>
+
+            <!-- Tactical contour pattern -->
+            <pattern id="contour-pattern" width="32" height="32" patternUnits="userSpaceOnUse">
+              <path d="M 4 22 Q 16 10 28 22" fill="none" stroke="#92400E" stroke-width="0.9" opacity="0.22" />
+            </pattern>
+          </defs>
+
+          <!-- PAN & ZOOM VIEWPORT GROUP -->
+          <g id="map-viewport" transform="translate(0,0) scale(1)">
+            
+            <!-- 1. TERRITORY BACKGROUND LAYER -->
+            <g id="layer-territory">
+              <!-- Northeast territory beyond national border (#B5CA7A olive green) -->
+              <path d="M 580,0 L 750,0 L 750,260 C 732,248 708,242 686,246 C 668,249 656,232 638,224 C 618,215 602,226 588,235 C 574,244 562,226 568,208 C 576,188 588,175 582,155 C 574,132 562,118 574,98 C 584,82 572,62 566,46 C 562,32 578,18 580,0 Z" fill="#B5CA7A" />
+
+              <!-- Tactical Terrain Relief (visible only in Tactical mode) -->
+              <g id="tactical-relief" opacity="0" class="transition-opacity duration-300">
+                <ellipse cx="420" cy="495" rx="75" ry="42" transform="rotate(-32 420 495)" fill="url(#contour-pattern)" stroke="#92400E" stroke-width="0.8" stroke-dasharray="3 3" opacity="0.6" />
+                <ellipse cx="515" cy="575" rx="70" ry="38" transform="rotate(-28 515 575)" fill="url(#contour-pattern)" stroke="#92400E" stroke-width="0.8" stroke-dasharray="3 3" opacity="0.6" />
+                <ellipse cx="260" cy="480" rx="110" ry="60" fill="url(#contour-pattern)" opacity="0.4" />
+                <text x="380" y="472" font-size="11" fill="#78350F" font-style="italic" class="font-serif-vn">Núi Mã Yên</text>
+                <text x="515" y="618" font-size="11" fill="#78350F" font-style="italic" class="font-serif-vn">Dãy Bảo Đài</text>
+              </g>
+            </g>
+
+            <!-- 2. RIVERS LAYER (#1D6FC2) -->
+            <g id="layer-rivers" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <!-- S. Kì Cùng (NW above Pha Lũy down past Khâu Ôn to right edge) -->
+              <path d="M 468,85 C 488,108 492,135 485,158 C 478,182 512,188 504,212 C 496,236 518,248 508,272 C 498,292 482,302 496,312 C 516,326 548,314 574,328 C 594,338 612,336 624,338 C 646,342 658,365 678,372 C 698,378 708,402 728,408 L 750,425" stroke="#1D6FC2" stroke-width="3.2" />
+              <path d="M 468,85 C 488,108 492,135 485,158 C 478,182 512,188 504,212 C 496,236 518,248 508,272 C 498,292 482,302 496,312 C 516,326 548,314 574,328 C 594,338 612,336 624,338 C 646,342 658,365 678,372 C 698,378 708,402 728,408 L 750,425" stroke="#93C5FD" stroke-width="1.3" class="river-flow" />
+
+              <!-- S. Thương (Winding from mid-left through Chi Lăng, Cần Trạm, Phố Cát, Xương Giang to southern confluence) -->
+              <path d="M 182,386 C 142,402 108,418 112,442 C 118,468 168,488 208,498 C 242,506 254,532 274,548 C 292,562 298,588 322,606 C 338,618 332,638 318,652 C 304,668 292,692 274,718 C 254,746 248,772 252,796 C 256,820 278,832 288,856 C 296,876 286,912 278,948 L 266,1000" stroke="#1D6FC2" stroke-width="3.4" />
+              <path d="M 182,386 C 142,402 108,418 112,442 C 118,468 168,488 208,498 C 242,506 254,532 274,548 C 292,562 298,588 322,606 C 338,618 332,638 318,652 C 304,668 292,692 274,718 C 254,746 248,772 252,796 C 256,820 278,832 288,856 C 296,876 286,912 278,948 L 266,1000" stroke="#93C5FD" stroke-width="1.3" class="river-flow" />
+
+              <!-- Upper branch of S. Thương coming down from near Ải Lưu through Chi Lăng -->
+              <path d="M 520,415 C 512,445 516,472 492,498 C 468,524 446,542 418,562 C 388,582 356,608 326,640" stroke="#1D6FC2" stroke-width="2.6" />
+              <path d="M 520,415 C 512,445 516,472 492,498 C 468,524 446,542 418,562 C 388,582 356,608 326,640" stroke="#93C5FD" stroke-width="1.1" class="river-flow" />
+
+              <!-- Small western creek joining near Cần Trạm / Phố Cát -->
+              <path d="M 118,605 C 128,632 126,658 114,682 C 104,702 122,722 146,734 C 168,744 188,735 206,722 C 224,708 238,696 258,692" stroke="#1D6FC2" stroke-width="2.1" />
+
+              <!-- S. Lục Nam (Winding from East to confluence near Xương Giang) -->
+              <path d="M 652,758 C 632,772 612,756 592,752 C 572,748 562,728 538,734 C 518,738 504,712 482,718 C 460,724 448,742 426,742 C 402,742 384,764 364,772 C 344,780 326,805 304,808 C 284,812 268,818 256,812" stroke="#1D6FC2" stroke-width="3" />
+              <path d="M 652,758 C 632,772 612,756 592,752 C 572,748 562,728 538,734 C 518,738 504,712 482,718 C 460,724 448,742 426,742 C 402,742 384,764 364,772 C 344,780 326,805 304,808 C 284,812 268,818 256,812" stroke="#93C5FD" stroke-width="1.2" class="river-flow" />
+
+              <!-- S. Cầu (From West past Thị Cầu to confluence with S. Thương) -->
+              <path d="M 0,785 C 18,805 32,832 52,824 C 72,816 86,842 108,846 C 128,850 142,832 162,844 C 182,856 198,872 218,864 C 236,856 254,872 266,892 C 274,906 278,926 278,948" stroke="#1D6FC2" stroke-width="3.2" />
+              <path d="M 0,785 C 18,805 32,832 52,824 C 72,816 86,842 108,846 C 128,850 142,832 162,844 C 182,856 198,872 218,864 C 236,856 254,872 266,892 C 274,906 278,926 278,948" stroke="#93C5FD" stroke-width="1.2" class="river-flow" />
+
+              <!-- S. Đuống (Bottom-left river flowing to southern confluence and east) -->
+              <path d="M 0,948 C 26,958 48,975 68,954 C 86,936 112,944 134,928 C 154,912 182,918 206,912 C 232,906 258,922 278,948 C 304,966 332,942 358,958 C 384,974 416,952 448,966 C 474,978 494,992 518,1000" stroke="#1D6FC2" stroke-width="3.2" />
+              <path d="M 0,948 C 26,958 48,975 68,954 C 86,936 112,944 134,928 C 154,912 182,918 206,912 C 232,906 258,922 278,948 C 304,966 332,942 358,958 C 384,974 416,952 448,966 C 474,978 494,992 518,1000" stroke="#93C5FD" stroke-width="1.2" class="river-flow" />
+            </g>
+
+            <!-- RIVER LABELS (Noto Serif Italic Blue) -->
+            <g id="layer-river-labels" class="font-serif-vn" font-size="16" font-style="italic" font-weight="600" fill="#1D6FC2">
+              <text x="498" y="136" transform="rotate(68 498,136)">S.Kì Cùng</text>
+              <text x="364" y="622" transform="rotate(-32 364,622)">S.Thương</text>
+              <text x="528" y="710" transform="rotate(24 528,710)">S.Lục Nam</text>
+              <text x="78" y="794" transform="rotate(34 78,794)">S.Cầu</text>
+              <text x="64" y="978" transform="rotate(-14 64,978)">S.Đuống</text>
+            </g>
+
+            <!-- 3. NATIONAL BORDER LAYER (Biên giới quốc gia ngày nay) -->
+            <g id="layer-border" data-category="national-border" class="legend-target">
+              <path d="M 580,0 C 578,18 562,32 566,46 C 572,62 584,82 574,98 C 562,118 574,132 582,155 C 588,175 576,188 568,208 C 562,226 574,244 588,235 C 602,226 618,215 638,224 C 656,232 668,249 686,246 C 708,242 732,248 750,260" fill="none" stroke="#0F172A" stroke-width="3.2" stroke-dasharray="14 6 2.5 6" stroke-linecap="round" />
+            </g>
+
+            <!-- 4. TACTICAL ARROWS LAYER -->
+            <g id="layer-arrows" filter="url(#drop-shadow-sm)">
+              
+              <!-- A. MING ADVANCE ARROWS (Hướng tiến quân của viện binh quân Minh) -->
+              <!-- Ming 1: NE Border -> Pha Lũy (Large curved blue arrow) -->
+              <g data-category="ming-attack" data-phases="0,1" class="legend-target phase-target">
+                <path d="M 708,42 C 668,78 632,126 602,188 L 594,176 L 592,220 L 626,190 L 612,190 C 642,142 674,106 704,88 Z" fill="url(#grad-ming-blue)" stroke="#0F172A" stroke-width="1.6" stroke-linejoin="round" />
+              </g>
+
+              <!-- Ming 2: Pha Lũy -> Khâu Ôn -->
+              <g data-category="ming-attack" data-phases="0,1" class="legend-target phase-target">
+                <path d="M 562,266 L 596,266 L 610,308 L 618,304 L 614,328 L 594,312 L 602,310 Z" fill="url(#grad-ming-blue)" stroke="#0F172A" stroke-width="1.5" stroke-linejoin="round" />
+              </g>
+
+              <!-- Ming 3: Khâu Ôn -> Ải Lưu -->
+              <g data-category="ming-attack" data-phases="0,1" class="legend-target phase-target">
+                <path d="M 604,344 L 624,358 L 592,412 L 600,416 L 576,428 L 576,400 L 584,405 Z" fill="url(#grad-ming-blue)" stroke="#0F172A" stroke-width="1.5" stroke-linejoin="round" />
+              </g>
+
+              <!-- Ming 4: Ải Lưu -> Chi Lăng -->
+              <g data-category="ming-attack" data-phases="0,1,2" class="legend-target phase-target">
+                <path d="M 548,464 C 522,474 498,488 482,505 L 478,498 L 472,522 L 496,515 L 490,510 C 508,498 528,490 546,486 Z" fill="url(#grad-ming-blue)" stroke="#0F172A" stroke-width="1.5" stroke-linejoin="round" />
+              </g>
+
+              <!-- Ming 5: Chi Lăng -> Cần Trạm -->
+              <g data-category="ming-attack" data-phases="0,3" class="legend-target phase-target">
+                <path d="M 386,554 C 356,558 332,576 320,604 L 314,598 L 314,624 L 336,608 L 328,606 C 342,584 362,574 384,570 Z" fill="url(#grad-ming-blue)" stroke="#0F172A" stroke-width="1.5" stroke-linejoin="round" />
+              </g>
+
+              <!-- Ming 6: Cần Trạm -> Phố Cát (short blue segment between stars) -->
+              <g data-category="ming-attack" data-phases="0,3,4" class="legend-target phase-target">
+                <path d="M 310,636 L 318,658 L 302,658 Z" fill="url(#grad-ming-blue)" stroke="#0F172A" stroke-width="1.3" />
+                <path d="M 294,682 L 282,700 L 296,698 Z" fill="url(#grad-ming-blue)" stroke="#0F172A" stroke-width="1.3" />
+              </g>
+
+              <!-- B. LAM SON LURE ARROWS (Hướng nhử địch vào trận địa - Orange/Yellow short arrows) -->
+              <g data-category="lam-son-lure" data-phases="0,1" class="legend-target phase-target">
+                <!-- Pha Lũy -> Khâu Ôn (2 arrows) -->
+                <polygon points="628,266 642,276 646,272 644,294 624,290 629,286 618,274" fill="url(#grad-lure)" stroke="#7C2D12" stroke-width="1.3" stroke-linejoin="round" />
+                <polygon points="646,300 656,306 646,322 652,325 634,332 632,314 638,317" fill="url(#grad-lure)" stroke="#7C2D12" stroke-width="1.3" stroke-linejoin="round" />
+                <!-- Khâu Ôn -> Ải Lưu (3 arrows) -->
+                <polygon points="632,360 644,360 644,376 650,376 638,390 626,376 632,376" fill="url(#grad-lure)" stroke="#7C2D12" stroke-width="1.3" stroke-linejoin="round" />
+                <polygon points="624,394 635,400 627,414 633,417 616,424 612,406 618,409" fill="url(#grad-lure)" stroke="#7C2D12" stroke-width="1.3" stroke-linejoin="round" />
+                <polygon points="612,434 612,446 596,448 597,454 582,444 595,432 596,438" fill="url(#grad-lure)" stroke="#7C2D12" stroke-width="1.3" stroke-linejoin="round" />
+                <!-- Ải Lưu -> Chi Lăng (2 arrows) -->
+                <polygon points="572,486 580,496 566,506 570,511 552,510 556,492 560,497" fill="url(#grad-lure)" stroke="#7C2D12" stroke-width="1.3" stroke-linejoin="round" />
+                <polygon points="538,512 538,524 522,524 522,530 508,518 522,506 522,512" fill="url(#grad-lure)" stroke="#7C2D12" stroke-width="1.3" stroke-linejoin="round" />
+              </g>
+
+              <!-- C. LAM SON BLOCKING ARROWS (Nghĩa quân Lam Sơn chặn đánh - Red swallowtail) -->
+              <!-- Upper passes: Pha Lũy, Khâu Ôn, Ải Lưu -->
+              <g data-category="lam-son-block" data-phases="0,1" class="legend-target phase-target">
+                <!-- Block at Pha Lũy -->
+                <polygon points="666,240 652,256 666,272 624,264 624,270 598,254 626,242 625,248" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.5" stroke-linejoin="round" />
+                <!-- Block at Khâu Ôn -->
+                <polygon points="550,304 558,318 538,332 574,338 570,346 594,342 582,320 578,326" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.5" stroke-linejoin="round" />
+                <!-- Block at Ải Lưu -->
+                <polygon points="538,374 536,392 514,390 540,414 534,420 556,428 556,404 550,408" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.5" stroke-linejoin="round" />
+              </g>
+
+              <!-- Cần Trạm & Phố Cát: 4 Large Red Swallowtail Arrows converging from East & West -->
+              <g data-category="lam-son-block" data-phases="0,3,4" class="legend-target phase-target">
+                <!-- NW into Cần Trạm -->
+                <polygon points="228,548 228,582 188,584 256,632 248,640 284,648 278,610 270,618" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.6" stroke-linejoin="round" />
+                <!-- NE into Cần Trạm / Phố Cát -->
+                <polygon points="418,612 406,646 444,664 362,672 364,684 320,676 354,642 356,654" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.6" stroke-linejoin="round" />
+                <!-- W into Phố Cát -->
+                <polygon points="150,672 164,694 142,714 212,708 212,718 244,700 214,680 214,690" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.6" stroke-linejoin="round" />
+                <!-- SE into Phố Cát / Xương Giang -->
+                <polygon points="432,754 406,766 426,804 342,746 336,756 306,720 354,724 348,734" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.6" stroke-linejoin="round" />
+              </g>
+
+              <!-- D. LAM SON AMBUSH ARCS (Nghĩa quân Lam Sơn phục kích) -->
+              <!-- Chi Lăng: 2 Red Ambush Pincers clamping the valley -->
+              <g data-category="lam-son-ambush" data-phases="0,2" class="legend-target phase-target">
+                <!-- NW Ambush Pincer at Chi Lăng -->
+                <path d="M 372,508 Q 416,482 436,442 L 452,452 Q 428,496 382,522 Z" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.5" stroke-linejoin="round" />
+                <polygon points="418,484 432,494 426,502 440,514 438,494 432,498 424,480" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.4" />
+                <!-- SE Ambush Pincer at Chi Lăng -->
+                <path d="M 456,602 Q 492,562 536,536 L 546,552 Q 504,576 470,614 Z" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.5" stroke-linejoin="round" />
+                <polygon points="484,562 476,550 482,545 466,544 470,560 475,556 480,568" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.4" />
+              </g>
+
+              <!-- Xương Giang: Tight ambush arcs closing in -->
+              <g data-category="lam-son-ambush" data-phases="0,5" class="legend-target phase-target">
+                <!-- Large Ambush Arc NE of Xương Giang fortress -->
+                <path d="M 180,752 Q 226,758 242,812 L 226,816 Q 212,772 178,768 Z" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.5" stroke-linejoin="round" />
+                <!-- Arrows pointing outward/inward matching reference -->
+                <polygon points="204,760 212,742 222,748 214,764" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.2" />
+                <polygon points="232,782 252,772 256,784 236,792" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.2" />
+              </g>
+
+              <!-- E. MING ARMY DESTROYED SYMBOL (Đạo viện binh quân Minh bị tiêu diệt ~260, 740) -->
+              <g data-category="ming-destroyed" data-phases="0,4,5" class="legend-target phase-target" transform="translate(260, 740)">
+                <!-- Blue burst/destroyed arrows -->
+                <path d="M 6,-16 L 12,-4 L 2,-2 L 8,14 L -4,4 L -14,12 L -8,-2 L -18,-8 L -4,-10 Z" fill="#1D4ED8" stroke="#0F172A" stroke-width="1.2" />
+                <!-- Red surrounding encirclement arcs -->
+                <path d="M -26,4 A 24,24 0 0,1 -8,-24 L -4,-18 A 18,18 0 0,0 -20,4 Z" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.2" />
+                <path d="M 10,24 A 24,24 0 0,0 28,-2 L 22,-4 A 18,18 0 0,1 8,18 Z" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.2" />
+                <!-- Crossing lines -->
+                <path d="M -14,-14 L 14,14 M 14,-14 L -14,14" stroke="#1E3A8A" stroke-width="2.2" stroke-linecap="round" />
+              </g>
+            </g>
+
+            <!-- 5. 9 INTERACTIVE LOCATIONS LAYER -->
+            <g id="layer-locations">
+
+              <!-- 1. PHA LŨY (585, 235) -->
+              <g id="node-pha-luy" onclick="selectLocation('pha-luy')" onmouseenter="showTooltip(event, 'Cửa ải Pha Lũy', '8/10/1427 • Cửa ngõ biên giới')" onmouseleave="hideTooltip()" data-category="national-border" data-phases="0,1" class="map-node legend-target phase-target" transform="translate(585, 235)">
+                <circle r="18" fill="#DC2626" opacity="0" class="loc-ring" />
+                <circle r="9.5" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.2" />
+                <text x="-32" y="14" text-anchor="end" font-size="19" font-weight="700" fill="#0F172A" class="font-serif-vn">PHA LŨY</text>
+              </g>
+
+              <!-- 2. KHÂU ÔN (624, 338) -->
+              <g id="node-khau-on" onclick="selectLocation('khau-on')" onmouseenter="showTooltip(event, 'Cửa ải Khâu Ôn', '8–9/10/1427 • Trần Lựu nhử địch')" onmouseleave="hideTooltip()" data-category="lam-son-lure" data-phases="0,1" class="map-node legend-target phase-target" transform="translate(624, 338)">
+                <circle r="18" fill="#DC2626" opacity="0" class="loc-ring" />
+                <circle r="9.5" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.2" />
+                <text x="18" y="18" text-anchor="start" font-size="19" font-weight="700" fill="#0F172A" class="font-serif-vn">KHÂU ÔN</text>
+              </g>
+
+              <!-- 3. ẢI LƯU (566, 440) -->
+              <g id="node-ai-luu" onclick="selectLocation('ai-luu')" onmouseenter="showTooltip(event, 'Ải Lưu', 'Sáng 10/10/1427 • Tiền tiêu Chi Lăng')" onmouseleave="hideTooltip()" data-category="lam-son-lure" data-phases="0,1,2" class="map-node legend-target phase-target" transform="translate(566, 440)">
+                <circle r="18" fill="#DC2626" opacity="0" class="loc-ring" />
+                <circle r="9.5" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.2" />
+                <text x="8" y="34" text-anchor="start" font-size="19" font-weight="700" fill="#0F172A" class="font-serif-vn">ẢI LƯU</text>
+              </g>
+
+              <!-- 4. CHI LĂNG (444, 535) - 6-pointed Gold-Orange Victory Star -->
+              <g id="node-chi-lang" onclick="selectLocation('chi-lang')" onmouseenter="showTooltip(event, 'Ải Chi Lăng', '10/10/1427 • Chém chết Liễu Thăng')" onmouseleave="hideTooltip()" data-category="victory-star" data-phases="0,2" class="map-node legend-target phase-target" transform="translate(444, 535)">
+                <circle r="30" fill="#DC2626" opacity="0" class="loc-ring" />
+                <polygon points="0,-30 7,-10 26,-16 14,0 28,12 8,10 6,30 -4,12 -24,20 -12,2 -28,-8 -8,-10" fill="url(#grad-victory-star)" stroke="#7F1D1D" stroke-width="1.8" filter="url(#drop-shadow-sm)" />
+                <text x="-38" y="6" text-anchor="end" font-size="20" font-weight="800" fill="#0F172A" class="font-serif-vn">CHI LĂNG</text>
+              </g>
+
+              <!-- 5. CẦN TRẠM (297, 667) - 6-pointed Gold-Orange Victory Star -->
+              <g id="node-can-tram" onclick="selectLocation('can-tram')" onmouseenter="showTooltip(event, 'Cần Trạm', '15/10/1427 • Giết Phó tướng Lương Minh')" onmouseleave="hideTooltip()" data-category="victory-star" data-phases="0,3" class="map-node legend-target phase-target" transform="translate(297, 667)">
+                <circle r="24" fill="#DC2626" opacity="0" class="loc-ring" />
+                <polygon points="0,-24 6,-8 22,-13 11,0 23,10 7,8 5,24 -3,10 -20,16 -10,2 -23,-6 -7,-8" fill="url(#grad-victory-star)" stroke="#7F1D1D" stroke-width="1.6" filter="url(#drop-shadow-sm)" />
+                <text x="-34" y="-12" text-anchor="end" font-size="18.5" font-weight="700" fill="#0F172A" class="font-serif-vn">CẦN TRẠM</text>
+              </g>
+
+              <!-- 6. PHỐ CÁT (279, 710) - 6-pointed Gold-Orange Victory Star -->
+              <g id="node-pho-cat" onclick="selectLocation('pho-cat')" onmouseenter="showTooltip(event, 'Phố Cát', '18/10/1427 • Lý Khánh tự vẫn')" onmouseleave="hideTooltip()" data-category="victory-star" data-phases="0,4" class="map-node legend-target phase-target" transform="translate(279, 710)">
+                <circle r="24" fill="#DC2626" opacity="0" class="loc-ring" />
+                <polygon points="0,-24 6,-8 22,-13 11,0 23,10 7,8 5,24 -3,10 -20,16 -10,2 -23,-6 -7,-8" fill="url(#grad-victory-star)" stroke="#7F1D1D" stroke-width="1.6" filter="url(#drop-shadow-sm)" />
+                <text x="38" y="-2" text-anchor="start" font-size="18.5" font-weight="700" fill="#0F172A" class="font-serif-vn">PHỐ CÁT</text>
+              </g>
+
+              <!-- 7. XƯƠNG GIANG (205, 795) - Thành địch bị tiêu diệt -->
+              <g id="node-xuong-giang" onclick="selectLocation('xuong-giang')" onmouseenter="showTooltip(event, 'Thành Xương Giang', '28/10 – 3/11/1427 • Đại thắng toàn diện')" onmouseleave="hideTooltip()" data-category="fort-destroyed" data-phases="0,5" class="map-node legend-target phase-target" transform="translate(205, 795)">
+                <circle r="28" fill="#DC2626" opacity="0" class="loc-ring" />
+                <!-- Red siege arc on SW -->
+                <path d="M -26,-6 A 26,26 0 0,0 -2,28 L 2,20 A 18,18 0 0,1 -18,-4 Z" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.4" />
+                <!-- White square with X -->
+                <rect x="-11" y="-11" width="22" height="22" fill="#FFFFFF" stroke="#0F172A" stroke-width="2" />
+                <path d="M -11,-11 L 11,11 M 11,-11 L -11,11" stroke="#0F172A" stroke-width="2" />
+                <text x="82" y="18" text-anchor="start" font-size="19.5" font-weight="800" fill="#0F172A" class="font-serif-vn">XƯƠNG GIANG</text>
+              </g>
+
+              <!-- 8. THỊ CẦU (135, 875) - Thành địch bị tiêu diệt -->
+              <g id="node-thi-cau" onclick="selectLocation('thi-cau')" onmouseenter="showTooltip(event, 'Thành Thị Cầu', 'Thành địch bị bao vây & tiêu diệt')" onmouseleave="hideTooltip()" data-category="fort-destroyed" data-phases="0,5" class="map-node legend-target phase-target" transform="translate(135, 875)">
+                <circle r="26" fill="#DC2626" opacity="0" class="loc-ring" />
+                <!-- Two red encirclement arcs -->
+                <path d="M -18,-22 A 26,26 0 0,0 -18,22 L -12,15 A 18,18 0 0,1 -12,-15 Z" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.4" />
+                <path d="M 18,-22 A 26,26 0 0,1 18,22 L 12,15 A 18,18 0 0,0 12,-15 Z" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.4" />
+                <!-- White square with X -->
+                <rect x="-11" y="-11" width="22" height="22" fill="#FFFFFF" stroke="#0F172A" stroke-width="2" />
+                <path d="M -11,-11 L 11,11 M 11,-11 L -11,11" stroke="#0F172A" stroke-width="2" />
+                <text x="0" y="42" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A" class="font-serif-vn">THỊ CẦU</text>
+              </g>
+
+              <!-- 9. CHÍ LINH (375, 905) - Thành địch bị bao vây -->
+              <g id="node-chi-linh" onclick="selectLocation('chi-linh')" onmouseenter="showTooltip(event, 'Thành Chí Linh', 'Thành địch bị nghĩa quân bao vây cô lập')" onmouseleave="hideTooltip()" data-category="fort-besieged" data-phases="0,5" class="map-node legend-target phase-target" transform="translate(375, 905)">
+                <circle r="26" fill="#DC2626" opacity="0" class="loc-ring" />
+                <!-- Two red encirclement arcs -->
+                <path d="M -18,-22 A 26,26 0 0,0 -18,22 L -12,15 A 18,18 0 0,1 -12,-15 Z" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.4" />
+                <path d="M 18,-22 A 26,26 0 0,1 18,22 L 12,15 A 18,18 0 0,0 12,-15 Z" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.4" />
+                <!-- Plain white square -->
+                <rect x="-11" y="-11" width="22" height="22" fill="#FFFFFF" stroke="#0F172A" stroke-width="2" />
+                <text x="48" y="8" text-anchor="start" font-size="19" font-weight="700" fill="#0F172A" class="font-serif-vn">CHÍ LINH</text>
+              </g>
+
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <!-- TIMELINE PLAYER BAR -->
+      <div class="bg-white rounded-2xl shadow-md border border-amber-900/15 p-3 sm:p-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+          <div class="flex items-center gap-2">
+            <!-- Auto-Play Button -->
+            <button id="btn-play-pause" onclick="togglePlayTimeline()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#991B1B] hover:bg-[#7F1D1D] text-white text-xs sm:text-sm font-bold shadow-sm transition">
+              <svg id="icon-play" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+              <svg id="icon-pause" class="w-4 h-4 hidden" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
+              </svg>
+              <span id="play-btn-text">Phát tự động</span>
+            </button>
+
+            <!-- Prev / Next -->
+            <div class="inline-flex rounded-xl border border-slate-200 bg-slate-50 p-0.5">
+              <button onclick="stepPhase(-1)" class="p-1.5 sm:p-2 rounded-lg hover:bg-white text-slate-700 transition" title="Mốc trước">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                </svg>
+              </button>
+              <button onclick="stepPhase(1)" class="p-1.5 sm:p-2 rounded-lg hover:bg-white text-slate-700 transition" title="Mốc tiếp theo">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-semibold text-slate-500">Mốc đang xem:</span>
+            <span id="timeline-badge" class="px-2.5 py-1 rounded-lg bg-amber-100 text-amber-950 border border-amber-300 text-xs font-bold">
+              Mốc 0: Toàn cảnh chiến dịch
+            </span>
+          </div>
+        </div>
+
+        <!-- 6 Milestones Grid -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-6 gap-1.5 sm:gap-2">
+          <button onclick="setPhase(0)" data-phase-btn="0" class="phase-btn text-left p-2 rounded-xl border-2 border-[#991B1B] bg-red-50 text-red-950 transition">
+            <div class="text-[10px] font-bold uppercase text-[#991B1B]">8/10 – 3/11/1427</div>
+            <div class="text-xs font-bold leading-snug mt-0.5">0. Toàn cảnh</div>
+          </button>
+          <button onclick="setPhase(1)" data-phase-btn="1" class="phase-btn text-left p-2 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 transition">
+            <div class="text-[10px] font-bold uppercase text-slate-500">8 – 9/10/1427</div>
+            <div class="text-xs font-bold leading-snug mt-0.5">1. Nhử địch</div>
+          </button>
+          <button onclick="setPhase(2)" data-phase-btn="2" class="phase-btn text-left p-2 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 transition">
+            <div class="text-[10px] font-bold uppercase text-slate-500">10/10/1427</div>
+            <div class="text-xs font-bold leading-snug mt-0.5">2. Ải Chi Lăng</div>
+          </button>
+          <button onclick="setPhase(3)" data-phase-btn="3" class="phase-btn text-left p-2 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 transition">
+            <div class="text-[10px] font-bold uppercase text-slate-500">15/10/1427</div>
+            <div class="text-xs font-bold leading-snug mt-0.5">3. Cần Trạm</div>
+          </button>
+          <button onclick="setPhase(4)" data-phase-btn="4" class="phase-btn text-left p-2 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 transition">
+            <div class="text-[10px] font-bold uppercase text-slate-500">18/10/1427</div>
+            <div class="text-xs font-bold leading-snug mt-0.5">4. Phố Cát</div>
+          </button>
+          <button onclick="setPhase(5)" data-phase-btn="5" class="phase-btn text-left p-2 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 transition">
+            <div class="text-[10px] font-bold uppercase text-slate-500">28/10 – 3/11</div>
+            <div class="text-xs font-bold leading-snug mt-0.5">5. Xương Giang</div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RIGHT COLUMN: INSPECTOR PANEL (36% on Desktop) -->
+    <aside class="w-full lg:w-[36%] bg-white rounded-2xl shadow-md border border-amber-900/15 flex flex-col overflow-hidden h-[680px] lg:h-[825px]">
+      
+      <!-- 3 Tabs -->
+      <div class="grid grid-cols-3 border-b border-slate-200 bg-[#F7F3E9] p-1.5 gap-1 shrink-0">
+        <button onclick="switchTab('events')" id="tab-btn-events" class="py-2 px-2 rounded-xl text-xs font-bold bg-white text-[#991B1B] shadow-sm border border-amber-900/15 transition">
+          Diễn biến
+        </button>
+        <button onclick="switchTab('forces')" id="tab-btn-forces" class="py-2 px-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-slate-900 transition">
+          Tương quan
+        </button>
+        <button onclick="switchTab('quiz')" id="tab-btn-quiz" class="py-2 px-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-slate-900 transition">
+          Trắc nghiệm
+        </button>
+      </div>
+
+      <!-- TAB 1: DIỄN BIẾN -->
+      <div id="tab-events" class="flex-1 overflow-y-auto custom-scroll p-4 space-y-4">
+        
+        <!-- Quick Location Pills -->
+        <div>
+          <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">Địa danh trọng yếu trên lược đồ:</div>
+          <div class="flex flex-wrap gap-1.5">
+            <button onclick="selectLocation('chi-lang')" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-red-50 text-[#991B1B] border border-red-200 hover:bg-red-100 transition">★ Chi Lăng</button>
+            <button onclick="selectLocation('xuong-giang')" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-red-50 text-[#991B1B] border border-red-200 hover:bg-red-100 transition">⚔ Xương Giang</button>
+            <button onclick="selectLocation('can-tram')" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-amber-50 text-amber-900 border border-amber-200 hover:bg-amber-100 transition">★ Cần Trạm</button>
+            <button onclick="selectLocation('pho-cat')" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-amber-50 text-amber-900 border border-amber-200 hover:bg-amber-100 transition">★ Phố Cát</button>
+            <button onclick="selectLocation('pha-luy')" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">○ Pha Lũy</button>
+            <button onclick="selectLocation('khau-on')" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">○ Khâu Ôn</button>
+            <button onclick="selectLocation('ai-luu')" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">○ Ải Lưu</button>
+            <button onclick="selectLocation('thi-cau')" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">⛨ Thị Cầu</button>
+            <button onclick="selectLocation('chi-linh')" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">⛨ Chí Linh</button>
+          </div>
+        </div>
+
+        <!-- Dynamic Detail Card -->
+        <div id="detail-card" class="rounded-2xl border border-amber-300/70 bg-gradient-to-b from-amber-50/70 to-white p-4 shadow-sm space-y-3">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- Bình Ngô Đại Cáo Quote Box -->
+        <blockquote class="rounded-xl bg-[#7F1D1D] text-amber-50 p-3.5 border-l-4 border-amber-400 shadow-sm">
+          <div class="text-[10px] font-bold uppercase tracking-widest text-amber-300 mb-1">
+            Trích Bình Ngô đại cáo (Nguyễn Trãi, 1428)
+          </div>
+          <p class="font-serif-vn italic text-xs sm:text-sm leading-relaxed text-amber-100">
+            “Lạng Giang, Lạng Sơn, thây chất đầy đường,<br/>
+            Xương Giang, Bình Than, máu trôi đỏ nước.”
+          </p>
+        </blockquote>
+      </div>
+
+      <!-- TAB 2: TƯƠNG QUAN & KẾT QUẢ -->
+      <div id="tab-forces" class="hidden flex-1 overflow-y-auto custom-scroll p-4 space-y-4">
+        <h2 class="font-serif-vn text-base font-extrabold text-slate-900 border-b border-slate-200 pb-2">
+          Tương quan lực lượng & Kết quả chiến dịch
+        </h2>
+
+        <!-- Two Sides Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <div class="p-3 rounded-xl bg-red-50/80 border border-red-200">
+            <div class="text-[11px] font-bold uppercase text-[#991B1B]">Nghĩa quân Lam Sơn</div>
+            <div class="text-sm font-extrabold text-red-950 mt-0.5">Thế chủ động chiến lược</div>
+            <ul class="mt-2 space-y-1 text-xs text-slate-700 list-disc pl-4">
+              <li><strong>Sở chỉ huy Bồ Đề:</strong> Lê Lợi, Nguyễn Trãi.</li>
+              <li><strong>Tướng trực tiếp:</strong> Lê Sát, Lưu Nhân Chú, Trần Lựu, Lê Bôi, Trần Nguyên Hãn, Phạm Vấn...</li>
+              <li><strong>Sách lược:</strong> “Vây thành diệt viện”, phục kích hẻm núi hiểm trở.</li>
+            </ul>
+          </div>
+
+          <div class="p-3 rounded-xl bg-blue-50/80 border border-blue-200">
+            <div class="text-[11px] font-bold uppercase text-[#1E3A8A]">Viện binh nhà Minh</div>
+            <div class="text-sm font-extrabold text-blue-950 mt-0.5">15 vạn quân (2 đạo lớn)</div>
+            <ul class="mt-2 space-y-1 text-xs text-slate-700 list-disc pl-4">
+              <li><strong>Đạo Quảng Tây (10 vạn):</strong> Liễu Thăng, Lương Minh, Lý Khánh, Thôi Tụ, Hoàng Phúc.</li>
+              <li><strong>Đạo Vân Nam (5 vạn):</strong> Mộc Thạnh (bị kìm chân tại ải Lê Hoa).</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Visual Bar Chart: Ming Army Fate (10 vạn đạo Liễu Thăng) -->
+        <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5">
+          <div class="text-xs font-extrabold text-slate-800">
+            Thống kê tổn thất đạo viện binh chủ lực của Liễu Thăng (10 vạn quân)
+          </div>
+
+          <div class="space-y-2 text-xs">
+            <div>
+              <div class="flex justify-between mb-1">
+                <span class="font-semibold text-slate-700">Bị tiêu diệt (chém chết tại trận)</span>
+                <span class="font-bold text-[#991B1B]">~50.000 quân (50%)</span>
+              </div>
+              <div class="w-full h-2.5 bg-slate-200 rounded-full overflow-hidden">
+                <div class="h-full bg-[#991B1B] rounded-full" style="width: 50%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between mb-1">
+                <span class="font-semibold text-slate-700">Bị bắt sống làm tù binh (gồm Thôi Tụ, Hoàng Phúc)</span>
+                <span class="font-bold text-[#B45309]">~30.000 quân (30%)</span>
+              </div>
+              <div class="w-full h-2.5 bg-slate-200 rounded-full overflow-hidden">
+                <div class="h-full bg-[#B45309] rounded-full" style="width: 30%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between mb-1">
+                <span class="font-semibold text-slate-700">Tan rã, đầu hàng hoặc thiệt mạng trên đường rút</span>
+                <span class="font-bold text-[#1E3A8A]">~20.000 quân (20%)</span>
+              </div>
+              <div class="w-full h-2.5 bg-slate-200 rounded-full overflow-hidden">
+                <div class="h-full bg-[#1E3A8A] rounded-full" style="width: 20%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Enemy Commanders Fate Table -->
+        <div class="border border-slate-200 rounded-xl overflow-hidden">
+          <div class="bg-[#F7F3E9] px-3 py-2 text-xs font-bold text-slate-800">
+            Số phận các tướng lĩnh chỉ huy đạo viện binh nhà Minh
+          </div>
+          <div class="divide-y divide-slate-200 text-xs">
+            <div class="p-2.5 flex justify-between items-center">
+              <span class="font-bold text-slate-800">Chinh Lỗ tướng quân Liễu Thăng</span>
+              <span class="px-2 py-0.5 rounded bg-red-100 text-red-900 font-semibold">Tử trận tại Chi Lăng (10/10)</span>
+            </div>
+            <div class="p-2.5 flex justify-between items-center">
+              <span class="font-bold text-slate-800">Phó tổng binh Lương Minh</span>
+              <span class="px-2 py-0.5 rounded bg-red-100 text-red-900 font-semibold">Tử trận tại Cần Trạm (15/10)</span>
+            </div>
+            <div class="p-2.5 flex justify-between items-center">
+              <span class="font-bold text-slate-800">Binh bộ Thượng thư Lý Khánh</span>
+              <span class="px-2 py-0.5 rounded bg-amber-100 text-amber-900 font-semibold">Tuyệt vọng tự vẫn (18/10)</span>
+            </div>
+            <div class="p-2.5 flex justify-between items-center">
+              <span class="font-bold text-slate-800">Thôi Tụ & Hoàng Phúc</span>
+              <span class="px-2 py-0.5 rounded bg-blue-100 text-blue-900 font-semibold">Bị bắt sống ở Xương Giang (3/11)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Historical Significance -->
+        <div class="rounded-xl bg-gradient-to-r from-[#7F1D1D] to-[#92400E] text-amber-50 p-3.5 space-y-1.5 shadow">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-amber-300">Ý nghĩa lịch sử to lớn</div>
+          <p class="text-xs leading-relaxed text-amber-100">
+            Chiến thắng Chi Lăng – Xương Giang đã đập tan hoàn toàn ý chí xâm lược của nhà Minh, buộc Vương Thông ở Đông Quan phải xin giảng hòa và chấp nhận <strong>Hội thề Đông Quan (10/12/1427)</strong>, kết thúc thắng lợi 10 năm khởi nghĩa Lam Sơn, mở ra kỷ nguyên độc lập lâu dài cho Đại Việt.
+          </p>
+        </div>
+      </div>
+
+      <!-- TAB 3: TRẮC NGHIỆM -->
+      <div id="tab-quiz" class="hidden flex-1 overflow-y-auto custom-scroll p-4 space-y-4">
+        <div class="flex items-center justify-between border-b border-slate-200 pb-2">
+          <div>
+            <h2 class="font-serif-vn text-base font-extrabold text-slate-900">Trắc nghiệm ôn tập</h2>
+            <p class="text-xs text-slate-500">5 câu hỏi bám sát tư liệu Bảo tàng Lịch sử Quốc gia</p>
+          </div>
+          <div id="quiz-score" class="px-2.5 py-1 rounded-lg bg-blue-50 border border-blue-200 text-[#1E3A8A] text-xs font-extrabold">
+            Điểm: 0/5
+          </div>
+        </div>
+
+        <div id="quiz-list" class="space-y-3.5">
+          <!-- Questions rendered by JS -->
+        </div>
+
+        <button onclick="resetQuiz()" class="w-full py-2.5 rounded-xl bg-slate-800 hover:bg-slate-900 text-white text-xs font-bold transition shadow-sm">
+          Làm lại bài trắc nghiệm
+        </button>
+      </div>
+
+    </aside>
+  </main>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    // ==========================================
+    // 1. HISTORICAL DATA (6 MILESTONES & 9 LOCATIONS)
+    // ==========================================
+    const PHASES = [
+      {
+        id: 0,
+        badge: "Mốc 0: Toàn cảnh chiến dịch (8/10 – 3/11/1427)",
+        title: "Toàn cảnh Chiến thắng Chi Lăng – Xương Giang",
+        time: "8/10 – 3/11/1427",
+        commanders: "Lam Sơn: Lê Lợi, Nguyễn Trãi (Sở chỉ huy Bồ Đề) • Quân Minh: Liễu Thăng (10 vạn), Mộc Thạnh (5 vạn)",
+        strategy: "Vây thành diệt viện — Tập trung chủ lực tiêu diệt đạo viện binh chủ lực của Liễu Thăng, đồng thời kìm chân Mộc Thạnh ở ải Lê Hoa.",
+        detail: "Tháng 10/1427, nhà Minh cử 15 vạn viện binh chia làm hai đạo sang cứu nguy cho Vương Thông đang bị vây khốn ở Đông Quan. Dưới sự chỉ đạo tài tình của Lê Lợi và Nguyễn Trãi, nghĩa quân Lam Sơn đã vây chặt các thành địch (Đông Quan, Xương Giang, Thị Cầu, Chí Linh) và tổ chức chuỗi trận phục kích liên hoàn từ Pha Lũy, Chi Lăng, Cần Trạm, Phố Cát đến đại thắng cuối cùng tại cánh đồng Xương Giang.",
+        focusLocation: "chi-lang"
+      },
+      {
+        id: 1,
+        badge: "Mốc 1: Nhử địch (8/10 – 9/10/1427)",
+        title: "Nhử địch qua Pha Lũy – Khâu Ôn – Ải Lưu",
+        time: "8/10 – 9/10/1427",
+        commanders: "Lam Sơn: Trần Lựu, Lê Bôi • Quân Minh: Liễu Thăng",
+        strategy: "Đánh chặn kết hợp giả thua rút lui để kéo giãn đội hình địch.",
+        detail: "Ngày 8/10/1427, Liễu Thăng dẫn 10 vạn quân vượt biên giới đánh vào cửa ải Pha Lũy. Tướng Trần Lựu và Lê Bôi chỉ huy quân ta đánh chặn quyết liệt rồi chủ động giả thua rút lui qua Khâu Ôn về Ải Lưu. Liên tiếp thắng trận nhỏ, Liễu Thăng vô cùng kiêu ngạo, bỏ mặc lời can ngăn của thuộc hạ, thúc đội kỵ binh tiên phong lao thẳng xuống ải Chi Lăng.",
+        focusLocation: "pha-luy"
+      },
+      {
+        id: 2,
+        badge: "Mốc 2: Đại thắng ải Chi Lăng (10/10/1427)",
+        title: "Đại thắng ải Chi Lăng — Chém chết Liễu Thăng",
+        time: "Ngày 10 tháng 10 năm 1427",
+        commanders: "Lam Sơn: Lê Sát, Lưu Nhân Chú, Trần Lựu, Lê Lãnh • Quân Minh: Liễu Thăng",
+        strategy: "Phục kích hẻm núi hai gọng kìm, chặt đứt đầu não chỉ huy địch.",
+        detail: "Trưa ngày 10/10/1427, Trần Lựu nhử Liễu Thăng cùng hơn 1 vạn quân tiên phong lọt sâu vào thung lũng Chi Lăng (khu vực núi Mã Yên). Hai cánh quân mai phục của Lê Sát và Lưu Nhân Chú từ hai bên sườn núi đồng loạt đổ xuống khóa chặt lối tiến thoái. Chủ tướng Liễu Thăng bị chém chết tại sườn núi Mã Yên, hơn 1 vạn quân tiên phong bị tiêu diệt gọn.",
+        focusLocation: "chi-lang"
+      },
+      {
+        id: 3,
+        badge: "Mốc 3: Trận Cần Trạm (15/10/1427)",
+        title: "Chặn đánh quyết liệt tại Cần Trạm — Giết Lương Minh",
+        time: "Ngày 15 tháng 10 năm 1427",
+        commanders: "Lam Sơn: Lê Sát, Lưu Nhân Chú, Trần Nguyên Hãn • Quân Minh: Lương Minh",
+        strategy: "Phục kích chặn đánh từ hai sườn Đông – Tây dọc sông Thương.",
+        detail: "Sau cái chết của Liễu Thăng, Phó tổng binh Lương Minh lên nắm quyền chỉ huy, cố gắng chấn chỉnh đội hình tiến xuống Xương Giang. Ngày 15/10/1427, khi quân Minh vừa tiến tới Cần Trạm, nghĩa quân Lam Sơn từ hai phía bất ngờ đổ ra đánh kẹp lại, tiêu diệt hơn 1 vạn quân địch. Phó tướng Lương Minh bị chém chết ngay tại trận.",
+        focusLocation: "can-tram"
+      },
+      {
+        id: 4,
+        badge: "Mốc 4: Phục kích Phố Cát (18/10/1427)",
+        title: "Phục kích Phố Cát — Thượng thư Lý Khánh tự vẫn",
+        time: "Ngày 18 tháng 10 năm 1427",
+        commanders: "Lam Sơn: Lê Sát, Lưu Nhân Chú • Quân Minh: Lý Khánh, Thôi Tụ, Hoàng Phúc",
+        strategy: "Truy kích liên hoàn, không cho địch có thời gian củng cố đội hình.",
+        detail: "Ba ngày sau trận Cần Trạm, ngày 18/10/1427, quân ta tiếp tục phục kích đánh tan đội hình quân Minh tại Phố Cát, tiêu diệt thêm hàng vạn tên. Trước tình thế tuyệt vọng, Binh bộ Thượng thư Lý Khánh phải thắt cổ tự vẫn. Quyền chỉ huy tàn quân rơi vào tay Thôi Tụ và Hoàng Phúc.",
+        focusLocation: "pho-cat"
+      },
+      {
+        id: 5,
+        badge: "Mốc 5: Đại thắng Xương Giang (28/10 – 3/11/1427)",
+        title: "Đại thắng Xương Giang — Xóa sổ hoàn toàn viện binh Minh",
+        time: "28/10 – 3/11/1427",
+        commanders: "Lam Sơn: Trần Nguyên Hãn, Phạm Vấn, Lê Sát, Lưu Nhân Chú • Quân Minh: Thôi Tụ, Hoàng Phúc",
+        strategy: "Hạ thành trước, bao vây tổng công kích tiêu diệt địch trên cánh đồng trống.",
+        detail: "Trước khi tàn quân Minh kịp tới, quân ta đã đánh hạ thành Xương Giang (28/10/1427). Khi Thôi Tụ và Hoàng Phúc dẫn 5 vạn quân còn lại kéo tới thấy thành đã mất, đành đóng trại giữa cánh đồng Xương Giang. Ngày 3/11/1427, đại quân Lam Sơn từ bốn phía tổng công kích, chém 5 vạn tên, bắt sống 3 vạn tù binh cùng Thôi Tụ và Hoàng Phúc, kết thúc toàn thắng chiến dịch.",
+        focusLocation: "xuong-giang"
+      }
+    ];
+
+    const LOCATIONS = {
+      "pha-luy": {
+        name: "Cửa ải Pha Lũy",
+        type: "Cửa ải biên giới",
+        time: "8/10/1427",
+        commanders: "Trần Lựu, Lê Bôi (Lam Sơn) vs. Liễu Thăng (Minh)",
+        strategy: "Đánh chặn tiêu hao, giả thua rút lui",
+        detail: "Cửa ngõ đầu tiên trên tuyến đường từ Quảng Tây vào Đại Việt. Tại đây, ngày 8/10/1427, Trần Lựu tổ chức chặn đánh đạo quân 10 vạn của Liễu Thăng rồi chủ động rút về Khâu Ôn theo đúng kế hoạch nhử địch."
+      },
+      "khau-on": {
+        name: "Cửa ải Khâu Ôn",
+        type: "Cửa ải phòng ngự bên sông Kì Cùng",
+        time: "8 – 9/10/1427",
+        commanders: "Trần Lựu (Lam Sơn) vs. Liễu Thăng (Minh)",
+        strategy: "Nhử địch kéo giãn đội hình",
+        detail: "Nằm bên bờ sông Kì Cùng. Quân ta tiếp tục đánh chặn nhỏ lẻ rồi rút về Ải Lưu, kích thích sự kiêu ngạo và chủ quan của Liễu Thăng, khiến y thúc quân tiên phong tách rời đại quân đuổi theo."
+      },
+      "ai-luu": {
+        name: "Ải Lưu",
+        type: "Cửa ải tiền tiêu Chi Lăng",
+        time: "Sáng 10/10/1427",
+        commanders: "Trần Lựu (Lam Sơn) vs. Liễu Thăng (Minh)",
+        strategy: "Dẫn dụ địch vào thung lũng tử địa",
+        detail: "Cửa ngõ trực tiếp dẫn vào thung lũng Chi Lăng hiểm trở. Sau giao tranh ngắn sáng 10/10, Trần Lựu rút qua Ải Lưu, đưa đội kỵ binh tiên phong của Liễu Thăng lọt thẳng vào ổ mai phục."
+      },
+      "chi-lang": {
+        name: "Ải Chi Lăng (Núi Mã Yên)",
+        type: "Nơi nghĩa quân Lam Sơn giành thắng lợi lớn",
+        time: "Trưa 10/10/1427",
+        commanders: "Lê Sát, Lưu Nhân Chú, Trần Lựu vs. Liễu Thăng",
+        strategy: "Phục kích hai gọng kìm trong thung lũng hẹp",
+        detail: "Địa hình lòng chảo dài 4 km, hai bên là vách núi đá dựng đứng. Khi Liễu Thăng lọt vào trận địa, hai cánh quân mai phục của Lê Sát và Lưu Nhân Chú đồng loạt đổ xuống, chém chết Liễu Thăng tại sườn núi Mã Yên và diệt hơn 1 vạn quân tiên phong."
+      },
+      "can-tram": {
+        name: "Cần Trạm",
+        type: "Nơi nghĩa quân Lam Sơn giành thắng lợi lớn",
+        time: "15/10/1427",
+        commanders: "Lê Sát, Lưu Nhân Chú, Trần Nguyên Hãn vs. Lương Minh",
+        strategy: "Đánh chặn kẹp hai sườn Đông – Tây",
+        detail: "Nằm ven sông Thương. Khi Phó tổng binh Lương Minh cố đưa quân vượt qua Cần Trạm để xuống Xương Giang, quân ta từ hai phía đánh kẹp lại, tiêu diệt hơn 1 vạn địch và chém chết Lương Minh tại trận."
+      },
+      "pho-cat": {
+        name: "Phố Cát",
+        type: "Nơi nghĩa quân Lam Sơn giành thắng lợi lớn",
+        time: "18/10/1427",
+        commanders: "Lê Sát, Lưu Nhân Chú vs. Lý Khánh, Thôi Tụ",
+        strategy: "Phục kích liên hoàn tiêu hao sinh lực địch",
+        detail: "Tiếp nối chiến thắng Cần Trạm, ngày 18/10 quân ta phục kích đánh tan quân Minh tại Phố Cát. Trước cảnh đại bại không lối thoát, Binh bộ Thượng thư Lý Khánh tuyệt vọng thắt cổ tự vẫn."
+      },
+      "xuong-giang": {
+        name: "Thành & Cánh đồng Xương Giang",
+        type: "Thành địch bị tiêu diệt & Đại thắng cuối cùng",
+        time: "28/10 – 3/11/1427",
+        commanders: "Trần Nguyên Hãn, Phạm Vấn, Lê Sát vs. Thôi Tụ, Hoàng Phúc",
+        strategy: "Hạ thành trước, tổng công kích tiêu diệt viện binh",
+        detail: "Quân ta đánh hạ thành Xương Giang ngày 28/10/1427, triệt phá hoàn toàn chỗ dựa của địch. Ngày 3/11/1427, đại quân Lam Sơn tổng công kích tiêu diệt 5 vạn quân Minh ngoài cánh đồng Xương Giang, bắt sống Thôi Tụ, Hoàng Phúc cùng 3 vạn tù binh."
+      },
+      "thi-cau": {
+        name: "Thành Thị Cầu",
+        type: "Thành địch bị tiêu diệt",
+        time: "Tháng 10/1427",
+        commanders: "Nghĩa quân Lam Sơn bao vây & hạ thành",
+        detail: "Nằm bên bờ sông Cầu, án ngữ tuyến đường thủy bộ huyết mạch nối Lạng Sơn với Đông Quan. Quân ta bao vây chặt và tiêu diệt cứ điểm này, cắt đứt hoàn toàn đường liên lạc giữa viện binh và thành Đông Quan.",
+        strategy: "Vây hãm cô lập, cắt đứt tiếp ứng"
+      },
+      "chi-linh": {
+        name: "Thành Chí Linh",
+        type: "Thành địch bị bao vây",
+        time: "Tháng 10/1427",
+        commanders: "Nghĩa quân Lam Sơn bao vây đồn trú Minh",
+        strategy: "Vây thành cô lập sườn phía Đông",
+        detail: "Cứ điểm quân sự quan trọng của quân Minh ở vùng đông bắc. Nghĩa quân bao vây chặt thành Chí Linh, khiến quân đồn trú bên trong không thể ra ứng cứu cho đạo viện binh của Liễu Thăng."
+      }
+    };
+
+    const QUIZ = [
+      {
+        q: "1. Trước 15 vạn viện binh nhà Minh tiến sang tháng 10/1427, Bộ chỉ huy Lam Sơn tại sở chỉ huy Bồ Đề đã đề ra phương châm tác chiến nào?",
+        options: [
+          "Tập trung toàn lực đánh chiếm thành Đông Quan trước",
+          "“Vây thành diệt viện”, tập trung chủ lực diệt đạo quân Liễu Thăng",
+          "Rút toàn bộ quân về căn cứ Chí Linh (Thanh Hóa) cố thủ",
+          "Chia đều lực lượng đánh cả Liễu Thăng và Mộc Thạnh cùng lúc"
+        ],
+        ans: 1,
+        exp: "Lê Lợi và Nguyễn Trãi xác định đạo quân 10 vạn của Liễu Thăng là mũi chủ công, nên tập trung chủ lực tiêu diệt đạo này đồng thời vây chặt các thành địch."
+      },
+      {
+        q: "2. Tướng lĩnh nào của nghĩa quân Lam Sơn đã trực tiếp chỉ huy chiến thuật vừa đánh vừa giả thua rút lui từ Pha Lũy qua Khâu Ôn, Ải Lưu để nhử Liễu Thăng vào Chi Lăng?",
+        options: [
+          "Trần Lựu",
+          "Phạm Văn Xảo",
+          "Trịnh Khả",
+          "Nguyễn Chích"
+        ],
+        ans: 0,
+        exp: "Tướng Trần Lựu (cùng Lê Bôi) đã thực hiện xuất sắc kế hoạch nhử địch, khiến Liễu Thăng chủ quan thúc quân tiên phong lao vào thung lũng Chi Lăng."
+      },
+      {
+        q: "3. Ngày 10/10/1427, chủ tướng Liễu Thăng bị nghĩa quân Lam Sơn chém chết tại địa điểm nào?",
+        options: [
+          "Cửa ải Pha Lũy",
+          "Sườn núi Mã Yên (Ải Chi Lăng)",
+          "Bến đò Thị Cầu",
+          "Cánh đồng Xương Giang"
+        ],
+        ans: 1,
+        exp: "Trưa ngày 10/10/1427, Liễu Thăng lọt vào ổ mai phục ở ải Chi Lăng và bị chém chết tại sườn núi Mã Yên."
+      },
+      {
+        q: "4. Sau trận Cần Trạm (15/10) và Phố Cát (18/10/1427), hai viên chỉ huy cao cấp nào của quân Minh lần lượt tử trận và tự vẫn?",
+        options: [
+          "Thôi Tụ và Hoàng Phúc",
+          "Vương Thông và Mộc Thạnh",
+          "Lương Minh (tử trận) và Lý Khánh (tự vẫn)",
+          "Trương Phụ và Sơn Thọ"
+        ],
+        ans: 2,
+        exp: "Phó tổng binh Lương Minh bị chém chết tại Cần Trạm (15/10), còn Binh bộ Thượng thư Lý Khánh tuyệt vọng thắt cổ tự vẫn sau trận Phố Cát (18/10)."
+      },
+      {
+        q: "5. Trong trận quyết chiến ngày 3/11/1427 tại cánh đồng Xương Giang, nghĩa quân Lam Sơn đã giành kết quả như thế nào?",
+        options: [
+          "Đẩy lui quân Minh rút chạy an toàn về biên giới",
+          "Chém 5 vạn tên, bắt sống 3 vạn tên cùng Thôi Tụ và Hoàng Phúc",
+          "Bắt sống Tổng binh Vương Thông ngay tại thành Xương Giang",
+          "Buộc Mộc Thạnh phải đầu hàng tại Xương Giang"
+        ],
+        ans: 1,
+        exp: "Ngày 3/11/1427, quân ta tổng công kích tiêu diệt hoàn toàn tàn quân Minh ở Xương Giang, chém 5 vạn, bắt sống 3 vạn tù binh cùng Thôi Tụ, Hoàng Phúc."
+      }
+    ];
+
+    // ==========================================
+    // 2. STATE & PAN/ZOOM CONTROLS
+    // ==========================================
+    let currentPhase = 0;
+    let activeLegend = null;
+    let isPlaying = false;
+    let playTimer = null;
+    let legendVisible = true;
+    let legendCollapsed = false;
+    let animEnabled = true;
+
+    // Pan & Zoom state
+    let scale = 1;
+    let panX = 0;
+    let panY = 0;
+    let isDragging = false;
+    let startX = 0;
+    let startY = 0;
+
+    const svgEl = document.getElementById("battle-svg");
+    const viewport = document.getElementById("map-viewport");
+
+    function updateTransform() {
+      viewport.setAttribute("transform", `translate(${panX}, ${panY}) scale(${scale})`);
+      document.getElementById("zoom-badge").textContent = `${Math.round(scale * 100)}%`;
+    }
+
+    function zoomMap(delta) {
+      const next = Math.min(Math.max(0.7, scale + delta), 2.8);
+      const cx = 375;
+      const cy = 500;
+      panX = cx - (cx - panX) * (next / scale);
+      panY = cy - (cy - panY) * (next / scale);
+      scale = next;
+      updateTransform();
+    }
+
+    function resetView() {
+      scale = 1;
+      panX = 0;
+      panY = 0;
+      updateTransform();
+      clearLegendFilter();
+    }
+
+    // Mouse Pan
+    svgEl.addEventListener("mousedown", (e) => {
+      if (e.target.closest(".map-node")) return;
+      isDragging = true;
+      startX = e.clientX - panX;
+      startY = e.clientY - panY;
+    });
+    window.addEventListener("mousemove", (e) => {
+      if (!isDragging) return;
+      panX = e.clientX - startX;
+      panY = e.clientY - startY;
+      updateTransform();
+    });
+    window.addEventListener("mouseup", () => { isDragging = false; });
+
+    // Touch Pan
+    svgEl.addEventListener("touchstart", (e) => {
+      if (e.touches.length === 1 && !e.target.closest(".map-node")) {
+        isDragging = true;
+        startX = e.touches[0].clientX - panX;
+        startY = e.touches[0].clientY - panY;
+      }
+    }, { passive: true });
+    svgEl.addEventListener("touchmove", (e) => {
+      if (!isDragging || e.touches.length !== 1) return;
+      panX = e.touches[0].clientX - startX;
+      panY = e.touches[0].clientY - startY;
+      updateTransform();
+    }, { passive: true });
+    svgEl.addEventListener("touchend", () => { isDragging = false; });
+
+    // Wheel Zoom
+    svgEl.addEventListener("wheel", (e) => {
+      e.preventDefault();
+      zoomMap(e.deltaY < 0 ? 0.14 : -0.14);
+    }, { passive: false });
+
+    // ==========================================
+    // 3. TOOLBAR CONTROLS
+    // ==========================================
+    function setMapTheme(theme) {
+      const container = document.getElementById("map-container");
+      const relief = document.getElementById("tactical-relief");
+      const btnSgk = document.getElementById("btn-theme-sgk");
+      const btnTac = document.getElementById("btn-theme-tactical");
+
+      if (theme === "sgk") {
+        container.classList.remove("map-theme-tactical");
+        container.classList.add("map-theme-sgk");
+        relief.setAttribute("opacity", "0");
+        btnSgk.className = "px-2.5 py-1.5 text-xs font-bold rounded-md bg-amber-400 text-red-950 shadow-sm transition";
+        btnTac.className = "px-2.5 py-1.5 text-xs font-semibold rounded-md text-amber-100 hover:text-white transition";
+      } else {
+        container.classList.remove("map-theme-sgk");
+        container.classList.add("map-theme-tactical");
+        relief.setAttribute("opacity", "1");
+        btnTac.className = "px-2.5 py-1.5 text-xs font-bold rounded-md bg-amber-400 text-red-950 shadow-sm transition";
+        btnSgk.className = "px-2.5 py-1.5 text-xs font-semibold rounded-md text-amber-100 hover:text-white transition";
+      }
+    }
+
+    function toggleLegendVisibility() {
+      legendVisible = !legendVisible;
+      document.getElementById("legend-panel").style.display = legendVisible ? "block" : "none";
+      document.getElementById("legend-btn-text").textContent = legendVisible ? "Ẩn Chú giải" : "Hiện Chú giải";
+    }
+
+    function toggleLegendCollapse() {
+      legendCollapsed = !legendCollapsed;
+      document.getElementById("legend-list").classList.toggle("hidden", legendCollapsed);
+      document.getElementById("legend-chevron").style.transform = legendCollapsed ? "rotate(-90deg)" : "rotate(0deg)";
+    }
+
+    function toggleAnimations() {
+      animEnabled = !animEnabled;
+      document.getElementById("map-container").classList.toggle("anim-enabled", animEnabled);
+      document.getElementById("anim-btn-text").textContent = animEnabled ? "Hiệu ứng: Bật" : "Hiệu ứng: Tắt";
+    }
+
+    // ==========================================
+    // 4. TOOLTIP & LEGEND INTERACTION
+    // ==========================================
+    function showTooltip(evt, title, sub) {
+      const tip = document.getElementById("map-tooltip");
+      document.getElementById("tooltip-title").textContent = title;
+      document.getElementById("tooltip-sub").textContent = sub;
+      tip.classList.remove("hidden");
+      tip.style.left = `${evt.clientX + 14}px`;
+      tip.style.top = `${evt.clientY - 12}px`;
+    }
+
+    function hideTooltip() {
+      document.getElementById("map-tooltip").classList.add("hidden");
+    }
+
+    function applyFilters() {
+      document.querySelectorAll(".legend-target").forEach((el) => {
+        const cat = el.getAttribute("data-category");
+        const phasesAttr = el.getAttribute("data-phases");
+        const phaseOk = !phasesAttr || currentPhase === 0 || phasesAttr.split(",").includes(String(currentPhase));
+        const legendOk = !activeLegend || cat === activeLegend;
+
+        if (phaseOk && legendOk) {
+          el.classList.remove("dimmed-el");
+          if (activeLegend && cat === activeLegend) {
+            el.classList.add("highlighted-el");
+          } else {
+            el.classList.remove("highlighted-el");
+          }
+        } else {
+          el.classList.add("dimmed-el");
+          el.classList.remove("highlighted-el");
+        }
+      });
+
+      document.querySelectorAll(".legend-item").forEach((row) => {
+        const type = row.getAttribute("data-legend");
+        if (activeLegend === type) {
+          row.classList.add("bg-amber-100", "ring-1", "ring-amber-600", "font-bold");
+        } else {
+          row.classList.remove("bg-amber-100", "ring-1", "ring-amber-600", "font-bold");
+        }
+      });
+
+      document.getElementById("btn-clear-filter").classList.toggle("hidden", !activeLegend);
+    }
+
+    function toggleLegendFilter(type) {
+      activeLegend = activeLegend === type ? null : type;
+      applyFilters();
+    }
+
+    function clearLegendFilter() {
+      activeLegend = null;
+      applyFilters();
+    }
+
+    function hoverLegend(type) {
+      if (activeLegend) return;
+      if (!type) {
+        applyFilters();
+        return;
+      }
+      document.querySelectorAll(".legend-target").forEach((el) => {
+        if (el.getAttribute("data-category") === type) {
+          el.classList.remove("dimmed-el");
+          el.classList.add("highlighted-el");
+        } else {
+          el.classList.add("dimmed-el");
+          el.classList.remove("highlighted-el");
+        }
+      });
+    }
+
+    // ==========================================
+    // 5. TIMELINE & INSPECTOR LOGIC
+    // ==========================================
+    function highlightLocationRing(locId) {
+      document.querySelectorAll(".loc-ring").forEach((r) => {
+        r.setAttribute("opacity", "0");
+        r.classList.remove("active-pulse-ring");
+      });
+      const node = document.getElementById(`node-${locId}`);
+      if (node) {
+        const ring = node.querySelector(".loc-ring");
+        if (ring) {
+          ring.setAttribute("opacity", "0.75");
+          ring.classList.add("active-pulse-ring");
+        }
+      }
+    }
+
+    function setPhase(idx) {
+      currentPhase = idx;
+      const p = PHASES[idx];
+
+      document.querySelectorAll(".phase-btn").forEach((btn) => {
+        const bIdx = Number(btn.getAttribute("data-phase-btn"));
+        if (bIdx === idx) {
+          btn.className = "phase-btn text-left p-2 rounded-xl border-2 border-[#991B1B] bg-red-50 text-red-950 transition shadow-sm";
+        } else {
+          btn.className = "phase-btn text-left p-2 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 transition";
+        }
+      });
+
+      document.getElementById("timeline-badge").textContent = p.badge;
+      highlightLocationRing(p.focusLocation);
+      switchTab("events");
+
+      document.getElementById("detail-card").innerHTML = `
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <span class="inline-block px-2 py-0.5 text-[11px] font-bold rounded-md bg-red-100 text-[#991B1B] border border-red-300">
+              Diễn biến theo dòng thời gian
+            </span>
+            <h3 class="font-serif-vn text-base sm:text-lg font-extrabold text-slate-900 mt-1">${p.title}</h3>
+          </div>
+          <span class="px-2 py-1 rounded-lg bg-[#991B1B] text-amber-200 text-[11px] font-bold shrink-0">${p.time}</span>
+        </div>
+        <div class="p-2.5 rounded-xl bg-white border border-slate-200 text-xs space-y-1">
+          <div><strong class="text-slate-500 uppercase text-[10px]">Tướng lĩnh:</strong> <span class="font-semibold text-slate-800">${p.commanders}</span></div>
+          <div><strong class="text-slate-500 uppercase text-[10px]">Chiến thuật:</strong> <span class="font-semibold text-[#991B1B]">${p.strategy}</span></div>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">${p.detail}</p>
+      `;
+
+      applyFilters();
+    }
+
+    function selectLocation(locId) {
+      const loc = LOCATIONS[locId];
+      if (!loc) return;
+      highlightLocationRing(locId);
+      switchTab("events");
+
+      document.getElementById("detail-card").innerHTML = `
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <span class="inline-block px-2 py-0.5 text-[11px] font-bold rounded-md bg-amber-100 text-amber-950 border border-amber-300">
+              ${loc.type}
+            </span>
+            <h3 class="font-serif-vn text-base sm:text-lg font-extrabold text-slate-900 mt-1">${loc.name}</h3>
+          </div>
+          <span class="px-2 py-1 rounded-lg bg-slate-800 text-amber-300 text-[11px] font-bold shrink-0">${loc.time}</span>
+        </div>
+        <div class="p-2.5 rounded-xl bg-white border border-slate-200 text-xs space-y-1">
+          <div><strong class="text-slate-500 uppercase text-[10px]">Chỉ huy:</strong> <span class="font-semibold text-slate-800">${loc.commanders}</span></div>
+          <div><strong class="text-slate-500 uppercase text-[10px]">Chiến thuật:</strong> <span class="font-semibold text-[#991B1B]">${loc.strategy}</span></div>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">${loc.detail}</p>
+      `;
+    }
+
+    function stepPhase(dir) {
+      let next = currentPhase + dir;
+      if (next > 5) next = 0;
+      if (next < 0) next = 5;
+      setPhase(next);
+    }
+
+    function togglePlayTimeline() {
+      isPlaying = !isPlaying;
+      document.getElementById("icon-play").classList.toggle("hidden", isPlaying);
+      document.getElementById("icon-pause").classList.toggle("hidden", !isPlaying);
+      document.getElementById("play-btn-text").textContent = isPlaying ? "Tạm dừng" : "Phát tự động";
+
+      if (isPlaying) {
+        if (currentPhase === 0) setPhase(1);
+        playTimer = setInterval(() => {
+          if (currentPhase >= 5) {
+            setPhase(0);
+            togglePlayTimeline();
+          } else {
+            setPhase(currentPhase + 1);
+          }
+        }, 4200);
+      } else {
+        clearInterval(playTimer);
+      }
+    }
+
+    // ==========================================
+    // 6. TABS & QUIZ
+    // ==========================================
+    function switchTab(tab) {
+      ["events", "forces", "quiz"].forEach((t) => {
+        document.getElementById(`tab-${t}`).classList.toggle("hidden", t !== tab);
+        const btn = document.getElementById(`tab-btn-${t}`);
+        if (t === tab) {
+          btn.className = "py-2 px-2 rounded-xl text-xs font-bold bg-white text-[#991B1B] shadow-sm border border-amber-900/15 transition";
+        } else {
+          btn.className = "py-2 px-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-slate-900 transition";
+        }
+      });
+    }
+
+    let answers = {};
+    function renderQuiz() {
+      const container = document.getElementById("quiz-list");
+      container.innerHTML = QUIZ.map((item, qi) => {
+        const done = answers[qi] !== undefined;
+        const picked = answers[qi];
+        const opts = item.options.map((opt, oi) => {
+          let cls = "border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-800";
+          if (done) {
+            if (oi === item.ans) cls = "border-emerald-500 bg-emerald-50 text-emerald-950 font-bold";
+            else if (oi === picked) cls = "border-red-500 bg-red-50 text-red-950 font-semibold";
+            else cls = "border-slate-200 bg-white text-slate-400";
+          }
+          return `
+            <button onclick="pickAnswer(${qi}, ${oi})" ${done ? "disabled" : ""} class="w-full text-left p-2.5 rounded-xl border text-xs transition flex items-start gap-2 ${cls}">
+              <span class="font-bold shrink-0">${String.fromCharCode(65 + oi)}.</span>
+              <span>${opt}</span>
+            </button>
+          `;
+        }).join("");
+
+        const fb = done ? `
+          <div class="mt-2 p-2.5 rounded-xl text-xs ${picked === item.ans ? "bg-emerald-100/70 text-emerald-950 border border-emerald-300" : "bg-red-100/70 text-red-950 border border-red-300"}">
+            <strong>${picked === item.ans ? "✓ Chính xác!" : "✕ Chưa đúng."}</strong> ${item.exp}
+          </div>
+        ` : "";
+
+        return `
+          <div class="p-3.5 rounded-2xl border border-slate-200 bg-white shadow-sm space-y-2">
+            <div class="text-xs font-bold text-slate-900 leading-snug">${item.q}</div>
+            <div class="space-y-1.5">${opts}</div>
+            ${fb}
+          </div>
+        `;
+      }).join("");
+
+      let score = 0;
+      QUIZ.forEach((item, i) => { if (answers[i] === item.ans) score++; });
+      document.getElementById("quiz-score").textContent = `Điểm: ${score}/${QUIZ.length}`;
+    }
+
+    function pickAnswer(qi, oi) {
+      if (answers[qi] !== undefined) return;
+      answers[qi] = oi;
+      renderQuiz();
+    }
+
+    function resetQuiz() {
+      answers = {};
+      renderQuiz();
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      setPhase(0);
+      renderQuiz();
+    });
+  </script>
+</body>
+</html>
